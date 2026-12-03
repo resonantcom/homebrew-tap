@@ -1,20 +1,27 @@
 # Homebrew Tap for Resonant
 
-## Install
+## Resonant (Official)
 
 ```sh
-brew tap resonantcom/tap
-brew install --cask resonant
+brew install --cask resonantcom/tap/resonant
 ```
 
-## Update
+Update / uninstall:
 
 ```sh
 brew upgrade --cask resonant
+brew uninstall --cask resonant
 ```
 
-## Uninstall
+## Resonant Community Edition (Open Source, MIT)
 
 ```sh
-brew uninstall --cask resonant
+brew install --cask resonantcom/tap/resonant-community
+```
+
+Update / uninstall:
+
+```sh
+brew upgrade --cask resonant-community
+brew uninstall --cask resonant-community
 ```
