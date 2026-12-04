@@ -4,10 +4,10 @@ cask "resonant-community" do
 
   url "https://github.com/tohmsc/resonant-community/releases/download/v#{version}/Resonant-Community-#{version}-arm64.dmg"
   name "Resonant Community"
-  desc "Open-source local-first dictation and meeting transcription app for macOS"
+  desc "Resonant (Open Source STT) — local-first dictation and meeting transcription for macOS"
   homepage "https://github.com/tohmsc/resonant-community"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Resonant Community.app"
