@@ -1,8 +1,8 @@
 cask "resonant" do
-  version "0.1.106"
-  sha256 "37fbc5a8d55c86c4d4d7fb6021f68dacb4b2df0c2ba03ba7cdd5aee238ca446d"
+  version "0.1.107"
+  sha256 "75738e3bd5e11ab7dd5863d116181b37dc48e036ce4738279243f6dc089f1073"
 
-  url "https://downloads.onresonant.com/Resonant-#{version}-build-20261204140647-arm64.dmg"
+  url "https://downloads.onresonant.com/Resonant-#{version}-build-20261204160935-arm64.dmg"
   name "Resonant"
   desc "Voice-first productivity app for macOS"
   homepage "https://onresonant.com"
