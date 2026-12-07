@@ -1,6 +1,6 @@
 cask "resonant-community" do
-  version "0.1.108"
-  sha256 "568d34bcca734fc82beccad9919c37c4ae182352803cfd0dc03733ae43013488"
+  version "0.1.109"
+  sha256 "2164e1fbe2a946ece5d6c875998de85b9a2d39194446f2ad0577b2706024f3b3"
 
   url "https://github.com/tohmsc/resonant-community/releases/download/v#{version}/Resonant-Community-#{version}-arm64.dmg"
   name "Resonant Community"
